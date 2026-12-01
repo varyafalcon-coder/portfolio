@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Varvara Sokolova</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE short sales page, plain and direct
+   IDEA results as one aligned ledger, work shown as real Instagram screenshots
+   PICTURE her photo in the header, then reels and feeds as the examples
+   COLOUR white, ink, warm grey, one sunset orange for figures only
+   TYPE Instrument Sans 400/500/600
+   LAYOUT one 960px column; results rows share fixed figure columns; examples as image strips */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#131313);
+--ink:light-dark(#1b1b1b,#ededed);
+--soft:light-dark(#6a6a6a,#a3a3a3);
+--line:light-dark(#e8e6e3,#2a2a2a);
+--panel:light-dark(#f5f4f2,#1c1c1c);
+--acc:light-dark(#c8460d,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 max(5vw,16px)}
+section{padding:48px 0}
+h1,h2,h3{font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,5.5vw,48px)}
+h2{font-size:clamp(30px,4vw,38px);margin-bottom:24px}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0}
+.soft{color:var(--soft)}
+
+.role{font-size:19px;color:var(--soft);margin:8px 0 0}
+.intro{font-size:19px;max-width:52ch;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;transition:background-color .15s}
+.btn:hover{background:var(--acc)}
+
+.ledger{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,9.5rem);gap:16px 24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.who a{color:var(--soft);font-size:15px}
+.who .per{color:var(--soft);font-size:15px;margin-top:2px}
+.fig b{display:block;font-size:30px;font-weight:500;line-height:1;letter-spacing:-.02em;color:var(--acc);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fig span{display:block;font-size:14px;line-height:1.35;color:var(--soft);margin-top:8px}
+
+.offer{padding-top:8px}
+.offer+.offer{margin-top:48px}
+.offer>h3{font-size:21px;margin-bottom:4px;color:var(--soft)}
+.skill{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:16px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.skill:first-of-type{border-top:1px solid var(--line);margin-top:16px}
+.skill h4{margin:0 0 4px;font-size:17px;font-weight:600}
+.shots{display:grid;gap:12px}
+.shots.reels{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shots.feeds{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shots figure{margin:0}
+.shots img{border-radius:12px;border:1px solid var(--line);width:100%}
+.shots.reels img{aspect-ratio:9/16;object-fit:cover;object-position:top}
+.shots.feeds img{aspect-ratio:3/4;object-fit:cover;object-position:top}
+.shots figcaption{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.35}
+.ex{font-size:17px}
+.sites{display:grid;gap:8px}
+.sites a{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:14px 16px;background:var(--panel);border-radius:10px;text-decoration:none;transition:background-color .15s}
+.sites a:hover{background:color-mix(in srgb,var(--panel),var(--acc) 12%)}
+.sites b{font-weight:500}
+.sites span{color:var(--soft);font-size:15px;text-align:right}
+
+.exp{display:grid;gap:0}
+.exp div{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.exp div:first-child{border-top:1px solid var(--line)}
+.exp .yr{color:var(--soft);font-variant-numeric:tabular-nums}
+.tags{color:var(--soft);font-size:17px}
+
+.contact{display:grid;gap:8px;max-width:480px;margin-top:20px}
+.contact a{display:flex;justify-content:space-between;gap:16px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;transition:border-color .15s}
+.contact a:hover{border-color:var(--acc)}
+.contact span{color:var(--soft);overflow-wrap:anywhere}
+.small{font-size:13px;color:var(--soft);margin-top:12px}
+footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
+
+@media(max-width:760px){
+ .row{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .row .who{grid-column:1/-1}
+ .skill{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+  .fig b{font-size:24px}
+ .shots.feeds{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sites a{flex-direction:column;gap:2px}.sites span{text-align:left}
+}
+.methods{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.methods span{background:var(--panel);border-radius:8px;padding:8px 12px;font-size:15px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:500}
+.lang{display:flex;gap:4px}
+.lang a{padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--soft)}
+.lang a[aria-current]{background:var(--panel);color:var(--ink)}
+header{padding:40px 0 48px;border-bottom:1px solid var(--line)}
+.id{display:flex;align-items:center;gap:24px;margin-bottom:24px}
+.id img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 28px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts dt{color:var(--soft);font-size:14px}
+.facts dd{margin:2px 0 0;font-weight:500}
+@media(max-width:560px){.id{flex-direction:column;align-items:flex-start;gap:16px}.id img{width:96px;height:96px}.facts{grid-template-columns:minmax(0,1fr);gap:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav class="top"><span>Varvara Sokolova</span><span class="lang"><a href="../">EN</a><a href="./" aria-current="page">IT</a></span></nav>
+
+<header>
+  <div class="id">
+    <img src="../img/varvara.jpg" alt="Varvara Sokolova" width="640" height="800">
+    <div>
+      <h1>Varvara Sokolova</h1>
+      <p class="role">Marketing, crescita su Instagram, reel, design, partnership</p>
+    </div>
+  </div>
+  <p class="intro">Aiuto le aziende a trovare clienti su Instagram: dalla ricerca e la strategia ai reel, al design e alle collaborazioni con i creator.</p>
+  <dl class="facts">
+    <div><dt>Esperienza</dt><dd>10 anni nel marketing</dd></div>
+    <div><dt>Lingue</dt><dd>Inglese, italiano, russo</dd></div>
+    <div><dt>Collaborazione</dt><dd>Continuativa o a progetto</dd></div>
+  </dl>
+  <div class="btns"><a class="btn" href="#contact">Contattami</a><a class="btn ghost" href="#results">Vedi i risultati</a></div>
+</header>
+
+<section id="results">
+  <h2>Risultati recenti</h2>
+  <div class="ledger">
+    <div class="row">
+      <div class="who"><h3>Firenze Rafting</h3><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div>
+      <div class="fig"><b>+2.300</b><span>follower in un anno</span></div>
+      <div class="fig"><b>0 → 10%</b><span>dei clienti ora arriva da Instagram</span></div>
+      <div class="fig"><b>15</b><span>collaborazioni con influencer</span></div>
+    </div>
+    <div class="row">
+      <div class="who"><h3>Dada School</h3><a href="https://instagram.com/da.da.school">@da.da.school</a></div>
+      <div class="fig"><b>+6.000</b><span>follower in 6 mesi, senza pubblicità</span></div>
+      <div class="fig"><b>80%</b><span>dei clienti del viaggio in Giappone è arrivato da post non sponsorizzati: €25.600</span></div>
+      <div class="fig"></div>
+    </div>
+    <div class="row">
+      <div class="who"><h3>The Future Rides</h3><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div>
+      <div class="fig"><b>15–40k</b><span>visualizzazioni per reel</span></div>
+      <div class="fig"><b>200</b><span>contatti nel primo mese</span></div>
+      <div class="fig"><b>€4.400</b><span>2 tour nel Sahara venduti con 4 video</span></div>
+    </div>
+    <div class="row">
+      <div class="who"><h3>Mulino Verde</h3><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div>
+      <div class="fig"><b>8</b><span>ritiri nel primo anno, tutti prenotati tramite Instagram</span></div>
+      <div class="fig"></div>
+      <div class="fig"></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Cosa offro</h2>
+
+  <div class="offer">
+    <h3>Marketing e Instagram</h3>
+    <div class="skill">
+      <div><h4>Ricerca e strategia</h4><p class="soft">Cosa pubblicare, per chi e perché</p></div>
+      <div class="methods"><span>Analisi dei concorrenti</span><span>Analisi del pubblico</span><span>Jobs To Be Done</span><span>Scala della consapevolezza di Hunt</span></div>
+    </div>
+    <div class="skill">
+      <div><h4>Reels</h4><p class="soft">Riprese, montaggio, hook che catturano</p></div>
+      <div class="shots reels">
+        <figure><img src="../img/fr-reel.jpg" alt="Firenze Rafting reel with fireworks over the Arno" loading="lazy"><figcaption>@firenzerafting, 122k visualizzazioni</figcaption></figure>
+        <figure><img src="../img/tfr-reel-1.jpg" alt="The Future Rides reel driving through the Sahara" loading="lazy"><figcaption>@thefuturerides, 37,1k visualizzazioni</figcaption></figure>
+        <figure><img src="../img/tfr-reel-2.jpg" alt="The Future Rides reel over sand dunes" loading="lazy"><figcaption>@thefuturerides, 16,3k visualizzazioni</figcaption></figure>
+      </div>
+    </div>
+    <div class="skill">
+      <div><h4>Collaborazioni con influencer</h4><p class="soft">Ricerca dei creator, brief, condizioni</p></div>
+      <p class="ex">15 collaborazioni per <a href="https://instagram.com/firenzerafting">@firenzerafting</a></p>
+    </div>
+  </div>
+
+  <div class="offer">
+    <h3>Design</h3>
+    <div class="skill">
+      <div><h4>Grafica per i social</h4><p class="soft">Caroselli, copertine, template, lo stile del feed</p></div>
+      <div class="shots feeds">
+        <figure><img src="../img/dada-grid.jpg" alt="Dada School Instagram feed" loading="lazy"><figcaption><a href="https://instagram.com/da.da.school">@da.da.school</a></figcaption></figure>
+        <figure><img src="../img/fr-grid.jpg" alt="Firenze Rafting Instagram feed" loading="lazy"><figcaption><a href="https://instagram.com/firenzerafting">@firenzerafting</a></figcaption></figure>
+        <figure><img src="../img/varyamente-grid.jpg" alt="Varyamente Instagram feed" loading="lazy"><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, il mio blog sul marketing</figcaption></figure>
+      </div>
+    </div>
+    <div class="skill">
+      <div><h4>Cataloghi e documenti</h4><p class="soft">Cataloghi prodotti, presentazioni per i partner, guide interne per il team</p></div>
+      <p class="ex"></p>
+    </div>
+  </div>
+
+  <div class="offer">
+    <h3>Siti web</h3>
+    <div class="skill">
+      <div><h4>Siti e landing page</h4><p class="soft">Servizio aggiuntivo, quando il progetto ne ha bisogno</p></div>
+      <div class="sites">
+        <a href="https://www.firenzerafting.it/"><b>Firenze Rafting</b><span>Homepage e tutte le pagine degli eventi</span></a>
+        <a href="https://varyafalcon-coder.github.io/mulinoverde/"><b>Mulino Verde</b><span>Sito bilingue con eventi e prenotazioni</span></a>
+        <a href="https://florencemediamag.com/"><b>Florence Media Mag</b><span>Guida a Firenze</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Esperienze precedenti</h2>
+  <div class="exp">
+    <div><span class="yr">2025</span><span>Festival Trust Your Body, Firenze</span></div>
+    <div><span class="yr">2022–2025</span><span>Art Heroes, marketing e program management</span></div>
+    <div><span class="yr">2018–2020</span><span>Festival “O, Da! Eda!”, San Pietroburgo</span></div>
+  </div>
+</section>
+
+<section id="interests">
+  <h2>Con chi vorrei lavorare</h2>
+  <p class="tags">Outdoor e avventura, viaggi, educazione, cliniche private e saloni.</p>
+</section>
+
+<section id="contact">
+  <h2>Contattami</h2>
+  <p class="soft">Scrivimi di cosa si occupa il tuo progetto e di cosa hai bisogno.</p>
+  <div class="contact">
+    <a href="mailto:varyafalcon@gmail.com">Email <span>varyafalcon@gmail.com</span></a>
+    <a href="https://t.me/varyaso">Telegram <span>@varyaso</span></a>
+    <a href="https://instagram.com/varyamente">Instagram <span>@varyamente</span></a>
+  </div>
+</section>
+
+</div>
+<footer><div class="wrap">Varvara Sokolova</div></footer>
+</body>
+</html>

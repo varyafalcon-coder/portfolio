@@ -29,24 +29,19 @@ img{max-width:100%;display:block}
 a{color:inherit;text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
 .wrap{max-width:960px;margin:0 auto;padding:0 max(5vw,16px)}
-section{padding:56px 0}
+section{padding:48px 0}
 h1,h2,h3{font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0}
-h1{font-size:clamp(36px,5.5vw,52px)}
-h2{font-size:clamp(26px,3.2vw,32px);margin-bottom:24px}
+h1{font-size:clamp(36px,5.5vw,48px)}
+h2{font-size:clamp(30px,4vw,38px);margin-bottom:24px}
 h3{font-size:20px;letter-spacing:-.01em}
 p{margin:0}
 .soft{color:var(--soft)}
 
-header{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:48px;align-items:center;padding:64px 0 48px;border-bottom:1px solid var(--line)}
-header img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%;height:auto}
-.role{font-size:20px;margin:12px 0 16px}
-.intro{color:var(--soft);font-size:17px;max-width:46ch;margin:0 0 24px}
+.role{font-size:19px;color:var(--soft);margin:8px 0 0}
+.intro{font-size:19px;max-width:52ch;margin:0 0 24px}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--bg)}
-.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;margin:0 0 28px}
-.facts dt{color:var(--soft)}
-.facts dd{margin:0}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;transition:background-color .15s}
 .btn:hover{background:var(--acc)}
 
@@ -59,7 +54,7 @@ header img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%;heigh
 
 .offer{padding-top:8px}
 .offer+.offer{margin-top:48px}
-.offer>h3{font-size:24px;margin-bottom:4px}
+.offer>h3{font-size:21px;margin-bottom:4px;color:var(--soft)}
 .skill{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:16px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
 .skill:first-of-type{border-top:1px solid var(--line);margin-top:16px}
 .skill h4{margin:0 0 4px;font-size:17px;font-weight:600}
@@ -97,34 +92,45 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
  .skill{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
- header{grid-template-columns:minmax(0,1fr);gap:24px;padding-top:40px}
- header img{max-width:200px}
- .fig b{font-size:24px}
+  .fig b{font-size:24px}
  .shots.feeds{grid-template-columns:repeat(2,minmax(0,1fr))}
  .sites a{flex-direction:column;gap:2px}.sites span{text-align:left}
 }
 .methods{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
 .methods span{background:var(--panel);border-radius:8px;padding:8px 12px;font-size:15px}
-@media(max-width:560px){header{grid-template-columns:minmax(0,1fr)}header img{max-width:260px}}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:500}
+.lang{display:flex;gap:4px}
+.lang a{padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--soft)}
+.lang a[aria-current]{background:var(--panel);color:var(--ink)}
+header{padding:40px 0 48px;border-bottom:1px solid var(--line)}
+.id{display:flex;align-items:center;gap:24px;margin-bottom:24px}
+.id img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 28px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts dt{color:var(--soft);font-size:14px}
+.facts dd{margin:2px 0 0;font-weight:500}
+@media(max-width:560px){.id{flex-direction:column;align-items:flex-start;gap:16px}.id img{width:96px;height:96px}.facts{grid-template-columns:minmax(0,1fr);gap:12px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
+<nav class="top"><span>Varvara Sokolova</span><span class="lang"><a href="./" aria-current="page">EN</a><a href="it/">IT</a></span></nav>
+
 <header>
-  <img src="img/varvara.jpg" alt="Varvara Sokolova" width="640" height="800">
-  <div>
-    <h1>Varvara Sokolova</h1>
-    <p class="role">Marketing, Instagram growth, short reels, design, partnerships</p>
-    <p class="intro">I help businesses get clients from Instagram: from research and strategy to reels, design and collaborations with creators.</p>
-    <dl class="facts">
-      <dt>Experience</dt><dd>10 years in marketing</dd>
-      <dt>Languages</dt><dd>English, Italian, Russian</dd>
-      <dt>Work format</dt><dd>Monthly or per project</dd>
-      <dt>Contact</dt><dd><a href="mailto:varyafalcon@gmail.com">varyafalcon@gmail.com</a>, <a href="https://t.me/varyaso">Telegram @varyaso</a></dd>
-    </dl>
-    <div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn ghost" href="#results">See results</a></div>
+  <div class="id">
+    <img src="img/varvara.jpg" alt="Varvara Sokolova" width="640" height="800">
+    <div>
+      <h1>Varvara Sokolova</h1>
+      <p class="role">Marketing, Instagram growth, short reels, design, partnerships</p>
+    </div>
   </div>
+  <p class="intro">I help businesses get clients from Instagram: from research and strategy to reels, design and collaborations with creators.</p>
+  <dl class="facts">
+    <div><dt>Experience</dt><dd>10 years in marketing</dd></div>
+    <div><dt>Languages</dt><dd>English, Italian, Russian</dd></div>
+    <div><dt>Work format</dt><dd>Continuous or project-based</dd></div>
+  </dl>
+  <div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn ghost" href="#results">See results</a></div>
 </header>
 
 <section id="results">
@@ -139,7 +145,7 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
     <div class="row">
       <div class="who"><h3>Dada School</h3><a href="https://instagram.com/da.da.school">@da.da.school</a></div>
       <div class="fig"><b>+6,000</b><span>followers in 6 months, no ads</span></div>
-      <div class="fig"><b>80%</b><span>of Japan trip clients came from unpaid posts: 8 clients × €3,200</span></div>
+      <div class="fig"><b>80%</b><span>of Japan trip clients came from unpaid posts: €25,600</span></div>
       <div class="fig"></div>
     </div>
     <div class="row">
@@ -214,13 +220,13 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
   <div class="exp">
     <div><span class="yr">2025</span><span>Trust Your Body festival, Florence</span></div>
     <div><span class="yr">2022–2025</span><span>Art Heroes, marketing and program management</span></div>
-    <div><span class="yr">2018–2020</span><span>O Da Eda festival, Saint Petersburg</span></div>
+    <div><span class="yr">2018–2020</span><span>“O, Da! Eda!” festival, Saint Petersburg</span></div>
   </div>
 </section>
 
 <section id="interests">
   <h2>I'd like to work with</h2>
-  <p class="tags">Outdoor and adventure, travel, education, private clinics and salons</p>
+  <p class="tags">Outdoor and adventure, travel, education, private clinics and salons.</p>
 </section>
 
 <section id="contact">
