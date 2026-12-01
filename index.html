@@ -37,9 +37,13 @@ h3{font-size:20px;letter-spacing:-.01em}
 p{margin:0}
 .soft{color:var(--soft)}
 
-header{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:40px;align-items:center;padding:64px 0 40px}
+header{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:48px;align-items:center;padding:64px 0 48px;border-bottom:1px solid var(--line)}
 header img{border-radius:16px;aspect-ratio:4/5;object-fit:cover;width:100%;height:auto}
-.role{font-size:20px;color:var(--soft);margin:12px 0 24px}
+.role{font-size:20px;margin:12px 0 16px}
+.intro{color:var(--soft);font-size:17px;max-width:46ch;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
 .facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;margin:0 0 28px}
 .facts dt{color:var(--soft)}
 .facts dd{margin:0}
@@ -99,6 +103,9 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
  .shots.feeds{grid-template-columns:repeat(2,minmax(0,1fr))}
  .sites a{flex-direction:column;gap:2px}.sites span{text-align:left}
 }
+.methods{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.methods span{background:var(--panel);border-radius:8px;padding:8px 12px;font-size:15px}
+@media(max-width:560px){header{grid-template-columns:minmax(0,1fr)}header img{max-width:260px}}
 </style>
 </head>
 <body>
@@ -108,20 +115,23 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
   <img src="img/varvara.jpg" alt="Varvara Sokolova" width="640" height="800">
   <div>
     <h1>Varvara Sokolova</h1>
-    <p class="role">Instagram marketing, short video and design</p>
+    <p class="role">Marketing, Instagram growth, short reels, design, partnerships</p>
+    <p class="intro">I help businesses get clients from Instagram: from research and strategy to reels, design and collaborations with creators.</p>
     <dl class="facts">
       <dt>Experience</dt><dd>10 years in marketing</dd>
       <dt>Languages</dt><dd>English, Italian, Russian</dd>
+      <dt>Work format</dt><dd>Monthly or per project</dd>
+      <dt>Contact</dt><dd><a href="mailto:varyafalcon@gmail.com">varyafalcon@gmail.com</a>, <a href="https://t.me/varyaso">Telegram @varyaso</a></dd>
     </dl>
-    <a class="btn" href="#contact">Get in touch</a>
+    <div class="btns"><a class="btn" href="#contact">Get in touch</a><a class="btn ghost" href="#results">See results</a></div>
   </div>
 </header>
 
 <section id="results">
-  <h2>Results</h2>
+  <h2>Recent results</h2>
   <div class="ledger">
     <div class="row">
-      <div class="who"><h3>Firenze Rafting</h3><a href="https://instagram.com/firenzerafting">@firenzerafting</a><div class="per">Since May 2025</div></div>
+      <div class="who"><h3>Firenze Rafting</h3><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div>
       <div class="fig"><b>+2,300</b><span>followers in a year</span></div>
       <div class="fig"><b>0 → 10%</b><span>of clients now come from Instagram</span></div>
       <div class="fig"><b>15</b><span>influencer collaborations</span></div>
@@ -129,18 +139,18 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
     <div class="row">
       <div class="who"><h3>Dada School</h3><a href="https://instagram.com/da.da.school">@da.da.school</a></div>
       <div class="fig"><b>+6,000</b><span>followers in 6 months, no ads</span></div>
-      <div class="fig"><b>80%</b><span>of Japan trip clients came from unpaid posts</span></div>
+      <div class="fig"><b>80%</b><span>of Japan trip clients came from unpaid posts: 8 clients × €3,200</span></div>
       <div class="fig"></div>
     </div>
     <div class="row">
       <div class="who"><h3>The Future Rides</h3><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div>
       <div class="fig"><b>15–40k</b><span>views per reel</span></div>
       <div class="fig"><b>200</b><span>leads in the first month</span></div>
-      <div class="fig"><b>2</b><span>Sahara New Year tours sold</span></div>
+      <div class="fig"><b>€4,400</b><span>2 Sahara tours sold from 4 videos</span></div>
     </div>
     <div class="row">
-      <div class="who"><h3>Mulino Verde</h3><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a><div class="per">First year</div></div>
-      <div class="fig"><b>8</b><span>retreats, all booked through Instagram</span></div>
+      <div class="who"><h3>Mulino Verde</h3><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div>
+      <div class="fig"><b>8</b><span>retreats in the first year, all booked through Instagram</span></div>
       <div class="fig"></div>
       <div class="fig"></div>
     </div>
@@ -148,12 +158,16 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
 </section>
 
 <section id="work">
-  <h2>What I do</h2>
+  <h2>What I offer</h2>
 
   <div class="offer">
-    <h3>Instagram marketing</h3>
+    <h3>Marketing and Instagram</h3>
     <div class="skill">
-      <div><h4>Reels</h4><p class="soft">Hooks, scripts, on-screen text</p></div>
+      <div><h4>Research and strategy</h4><p class="soft">What to post, for whom and why</p></div>
+      <div class="methods"><span>Competitor analysis</span><span>Target audience research</span><span>Jobs To Be Done</span><span>Hunt's ladder of awareness</span></div>
+    </div>
+    <div class="skill">
+      <div><h4>Reels</h4><p class="soft">Filming, editing, writing captivating hooks</p></div>
       <div class="shots reels">
         <figure><img src="img/fr-reel.jpg" alt="Firenze Rafting reel with fireworks over the Arno" loading="lazy"><figcaption>@firenzerafting, 122k views</figcaption></figure>
         <figure><img src="img/tfr-reel-1.jpg" alt="The Future Rides reel driving through the Sahara" loading="lazy"><figcaption>@thefuturerides, 37.1k views</figcaption></figure>
@@ -177,15 +191,15 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
       </div>
     </div>
     <div class="skill">
-      <div><h4>Catalogs and documents</h4><p class="soft">Partner catalogs, internal guides</p></div>
-      <p class="ex">Catalogs and internal documentation for Firenze Rafting</p>
+      <div><h4>Catalogs and documents</h4><p class="soft">Product catalogs, partner presentations, internal guides for the team</p></div>
+      <p class="ex"></p>
     </div>
   </div>
 
   <div class="offer">
     <h3>Websites</h3>
     <div class="skill">
-      <div><h4>Sites and landing pages</h4><p class="soft">When the project needs one</p></div>
+      <div><h4>Sites and landing pages</h4><p class="soft">Add-on, when the project needs one</p></div>
       <div class="sites">
         <a href="https://www.firenzerafting.it/"><b>Firenze Rafting</b><span>Homepage and all event pages</span></a>
         <a href="https://varyafalcon-coder.github.io/mulinoverde/"><b>Mulino Verde</b><span>Bilingual site with events and booking</span></a>
@@ -206,7 +220,7 @@ footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
 
 <section id="interests">
   <h2>I'd like to work with</h2>
-  <p class="tags">Outdoor and adventure, travel, education, private clinics and professional cosmetology salons</p>
+  <p class="tags">Outdoor and adventure, travel, education, private clinics and salons</p>
 </section>
 
 <section id="contact">
