@@ -143,6 +143,27 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 .who h4{font-size:20px;font-weight:500;margin:0;letter-spacing:-.01em}
 @media(max-width:760px){.menu{display:none}.svc,.about{grid-template-columns:minmax(0,1fr)}.about img{max-width:220px}.facts2{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.nav .btn{display:none}}
+.case{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:12px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.case:last-child{border-bottom:1px solid var(--line)}
+.cmeta h3{font-size:20px;margin-bottom:4px}
+.cmeta p{color:var(--soft);font-size:15px;margin-bottom:4px}
+.cmeta a{color:var(--soft);font-size:15px}
+.chead{font-size:clamp(19px,2vw,22px);line-height:1.4;margin-bottom:8px}
+.chead b{font-weight:600}
+.cdet{color:var(--soft)}
+.sub{margin-top:56px}
+.sub2{font-size:16px;font-weight:600;margin:28px 0 12px}
+.srv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.srv:first-child{border-top:1px solid var(--ink)}
+.shead h3{font-size:24px;margin-bottom:6px}
+.fmt{display:inline-block;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:14px}
+.shead p{font-size:17px}
+.srv ul{margin:0 0 16px;padding-left:18px}
+.srv li{margin-bottom:8px}
+.sproof{font-size:15px;color:var(--soft);padding-top:12px;border-top:1px solid var(--line)}
+.sproof span{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:2px}
+@media(max-width:760px){.case,.srv{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body id="top">
@@ -165,17 +186,13 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 
 <section id="work">
   <h2>Lavori</h2>
-  <div class="ledger">
-<div class="row"><div class="who"><h4>Firenze Rafting</h4><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div><div class="fig"><b>+2.300</b><span>follower in un anno</span></div><div class="fig"><b>0 → 10%</b><span>dei clienti ora arriva da Instagram</span></div><div class="fig"><b>15</b><span>collaborazioni con influencer</span></div></div>
-<div class="row"><div class="who"><h4>Dada School</h4><a href="https://instagram.com/da.da.school">@da.da.school</a></div><div class="fig"><b>+6.000</b><span>follower in 6 mesi, senza pubblicità</span></div><div class="fig"><b>80%</b><span>dei clienti del viaggio in Giappone è arrivato da post non sponsorizzati: €25.600</span></div><div class="fig"></div></div>
-<div class="row"><div class="who"><h4>The Future Rides</h4><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div><div class="fig"><b>15–40k</b><span>visualizzazioni per reel</span></div><div class="fig"><b>200</b><span>contatti nel primo mese</span></div><div class="fig"><b>€4.400</b><span>2 tour nel Sahara venduti con 4 video</span></div></div>
-<div class="row"><div class="who"><h4>Mulino Verde</h4><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div><div class="fig"><b>8</b><span>ritiri nel primo anno, tutti prenotati tramite Instagram</span></div><div class="fig"></div><div class="fig"></div></div>
-  </div>
-  <h3 class="sub">Reels</h3>
+  <div class="cases"><article class="case"><div class="cmeta"><h3>Firenze Rafting</h3><p>Rafting e attività outdoor in Toscana</p><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div><div class="cbody"><p class="chead">Instagram ha iniziato a portare clienti: ora il <b>10%</b> delle prenotazioni arriva da lì, prima nessuna.</p><p class="cdet">+2.300 follower in un anno e 15 collaborazioni con creator.</p></div></article><article class="case"><div class="cmeta"><h3>Dada School</h3><p>Piattaforma di educazione alternativa</p><a href="https://instagram.com/da.da.school">@da.da.school</a></div><div class="cbody"><p class="chead">Il viaggio in Giappone venduto con post organici: <b>80%</b> dei clienti, <b>€25.600</b>.</p><p class="cdet">+6.000 follower in 6 mesi, senza pubblicità.</p></div></article><article class="case"><div class="cmeta"><h3>The Future Rides</h3><p>Tour in moto elettrica</p><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div><div class="cbody"><p class="chead">4 video hanno venduto 2 posti per il Capodanno nel Sahara: <b>€4.400</b>.</p><p class="cdet">200 contatti e 15–40k visualizzazioni per reel nel primo mese.</p></div></article><article class="case"><div class="cmeta"><h3>Mulino Verde</h3><p>Mulino storico con spazio eventi</p><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div><div class="cbody"><p class="chead"><b>8 ritiri</b> nel primo anno, tutti prenotati tramite Instagram.</p><p class="cdet">Ho anche realizzato il sito bilingue con eventi e prenotazioni.</p></div></article></div>
+  <h3 class="sub">Esempi</h3>
+  <h4 class="sub2">Reels</h4>
   <div class="shots reels"><figure><a class="shot" href="https://www.instagram.com/reel/DZvS_wLRZI8/"><img src="../img/fr-reel.jpg" alt="Reel di Firenze Rafting con i fuochi sull'Arno" loading="lazy"></a><figcaption>@firenzerafting, 122k visualizzazioni</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgUUu5BTLpP/"><img src="../img/tfr-reel-1.jpg" alt="Reel di The Future Rides nel Sahara" loading="lazy"></a><figcaption>@thefuturerides, 37,1k visualizzazioni</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgSsjGMTqU1/"><img src="../img/tfr-reel-2.jpg" alt="Reel di The Future Rides sulle dune" loading="lazy"></a><figcaption>@thefuturerides, 16,3k visualizzazioni</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgyC3C_s5b-/"><img src="../img/tfr-reel-3.jpg" alt="Reel di The Future Rides sulle colline dell'Umbria" loading="lazy"></a><figcaption>@thefuturerides</figcaption></figure></div>
-  <h3 class="sub">Design</h3>
+  <h4 class="sub2">Design</h4>
   <div class="shots feeds"><figure><a class="shot" href="https://instagram.com/da.da.school"><img src="../img/dada-grid.jpg" alt="Dada School Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/da.da.school">@da.da.school</a></figcaption></figure><figure><a class="shot" href="https://instagram.com/firenzerafting"><img src="../img/fr-grid.jpg" alt="Firenze Rafting Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/firenzerafting">@firenzerafting</a></figcaption></figure><figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-2.jpg" alt="Varyamente Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, il mio blog sul marketing</figcaption></figure><figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-3.jpg" alt="Varyamente Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, il mio blog sul marketing</figcaption></figure></div>
-  <h3 class="sub">Siti web</h3>
+  <h4 class="sub2">Siti web</h4>
   <div class="sites">
     <a href="https://www.firenzerafting.it/"><b>Firenze Rafting</b><span>Homepage e tutte le pagine degli eventi</span></a>
     <a href="https://varyafalcon-coder.github.io/mulinoverde/"><b>Mulino Verde</b><span>Sito bilingue con eventi e prenotazioni</span></a>
@@ -185,7 +202,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 
 <section id="services">
   <h2>Servizi</h2>
-  <div class="svc"><div class="card"><h3>Gestione completa del profilo</h3><p>Gestisco il tuo Instagram dalla strategia ai risultati.</p><ul><li>Ricerca: concorrenti, pubblico, Jobs To Be Done, scala di Hunt</li><li>Piano editoriale e rubriche</li><li>Reel: riprese, montaggio, hook</li><li>Design dei post</li><li>Collaborazioni con influencer</li><li>Risultati ogni mese</li></ul></div><div class="card"><h3>Consulenza SMM</h3><p>Una sessione sul tuo Instagram.</p><ul><li>Cosa funziona nel profilo e cosa cambiare</li><li>Da dove iniziare e cosa pubblicare</li><li>Risposte alle tue domande</li></ul></div><div class="card"><h3>Design di siti web</h3><p>Siti e landing page facili da leggere e da cui è facile prenotare.</p><ul><li>Landing page e siti con più pagine</li><li>Versioni in più lingue</li><li>Pagine eventi, moduli di prenotazione, iscrizione alla newsletter</li></ul></div><div class="card"><h3>Design dei post Instagram</h3><p>Grafiche che rendono il feed riconoscibile.</p><ul><li>Caroselli e copertine</li><li>Template riutilizzabili dal team</li><li>Lo stile visivo del feed</li></ul></div></div>
+  <div class="srvs"><article class="srv"><div class="shead"><h3>Gestione di Instagram</h3><span class="fmt">Mensile</span><p>Per le aziende che vogliono clienti da Instagram, non solo like.</p></div><div><ul><li>Analisi di concorrenti e pubblico, poi strategia e piano editoriale</li><li>Reel: riprese, montaggio, hook</li><li>Design dei post e collaborazioni con creator</li><li>I numeri del mese: cosa ha portato richieste e cosa cambiamo</li></ul><p class="sproof"><span>In pratica</span>Dada School: l'80% dei clienti del viaggio in Giappone è arrivato da Instagram, senza pubblicità.</p></div></article><article class="srv"><div class="shead"><h3>Consulenza SMM</h3><span class="fmt">Una call</span><p>Quando pubblichi con costanza ma non arrivano clienti, o prima di assumere un social media manager.</p></div><div><ul><li>Studio il profilo e i concorrenti prima della call</li><li>Cosa funziona, cosa sistemare per primo, cosa pubblicare</li><li>Una lista chiara dei prossimi passi</li></ul></div></article><article class="srv"><div class="shead"><h3>Design dei post Instagram</h3><span class="fmt">Progetto o mensile</span><p>Per i brand il cui feed sembra casuale e non gli somiglia.</p></div><div><ul><li>Lo stile visivo del feed: colori, font, layout</li><li>Caroselli e copertine</li><li>Template che il team può continuare a usare</li></ul><p class="sproof"><span>In pratica</span>I feed di Dada School e Firenze Rafting qui sopra.</p></div></article><article class="srv"><div class="shead"><h3>Design di siti web</h3><span class="fmt">Progetto</span><p>Quando Instagram porta persone ma non c'è un buon posto dove mandarle.</p></div><div><ul><li>Una landing page o un sito con più pagine</li><li>Versioni in più lingue</li><li>Pagine eventi, moduli di prenotazione, iscrizione alla newsletter</li></ul><p class="sproof"><span>In pratica</span>Il sito di Mulino Verde, le pagine eventi di Firenze Rafting.</p></div></article></div>
 </section>
 
 <section id="about">

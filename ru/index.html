@@ -143,6 +143,27 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 .who h4{font-size:20px;font-weight:500;margin:0;letter-spacing:-.01em}
 @media(max-width:760px){.menu{display:none}.svc,.about{grid-template-columns:minmax(0,1fr)}.about img{max-width:220px}.facts2{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.nav .btn{display:none}}
+.case{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:12px 40px;padding:28px 0;border-top:1px solid var(--line)}
+.case:last-child{border-bottom:1px solid var(--line)}
+.cmeta h3{font-size:20px;margin-bottom:4px}
+.cmeta p{color:var(--soft);font-size:15px;margin-bottom:4px}
+.cmeta a{color:var(--soft);font-size:15px}
+.chead{font-size:clamp(19px,2vw,22px);line-height:1.4;margin-bottom:8px}
+.chead b{font-weight:600}
+.cdet{color:var(--soft)}
+.sub{margin-top:56px}
+.sub2{font-size:16px;font-weight:600;margin:28px 0 12px}
+.srv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.srv:first-child{border-top:1px solid var(--ink)}
+.shead h3{font-size:24px;margin-bottom:6px}
+.fmt{display:inline-block;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:14px}
+.shead p{font-size:17px}
+.srv ul{margin:0 0 16px;padding-left:18px}
+.srv li{margin-bottom:8px}
+.sproof{font-size:15px;color:var(--soft);padding-top:12px;border-top:1px solid var(--line)}
+.sproof span{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:2px}
+@media(max-width:760px){.case,.srv{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body id="top">
@@ -165,17 +186,13 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 
 <section id="work">
   <h2>Работы</h2>
-  <div class="ledger">
-<div class="row"><div class="who"><h4>Firenze Rafting</h4><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div><div class="fig"><b>+2 300</b><span>подписчиков за год</span></div><div class="fig"><b>0 → 10%</b><span>клиентов теперь приходят из Instagram</span></div><div class="fig"><b>15</b><span>коллабораций с блогерами</span></div></div>
-<div class="row"><div class="who"><h4>Dada School</h4><a href="https://instagram.com/da.da.school">@da.da.school</a></div><div class="fig"><b>+6 000</b><span>подписчиков за 6 месяцев без рекламы</span></div><div class="fig"><b>80%</b><span>клиентов поездки в Японию пришли с неоплаченных постов: €25 600</span></div><div class="fig"></div></div>
-<div class="row"><div class="who"><h4>The Future Rides</h4><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div><div class="fig"><b>15–40k</b><span>просмотров на рилс</span></div><div class="fig"><b>200</b><span>заявок за первый месяц</span></div><div class="fig"><b>€4 400</b><span>2 тура в Сахару, проданных с 4 видео</span></div></div>
-<div class="row"><div class="who"><h4>Mulino Verde</h4><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div><div class="fig"><b>8</b><span>ретритов за первый год, все записи через Instagram</span></div><div class="fig"></div><div class="fig"></div></div>
-  </div>
-  <h3 class="sub">Reels</h3>
+  <div class="cases"><article class="case"><div class="cmeta"><h3>Firenze Rafting</h3><p>Рафтинг и outdoor-активности в Тоскане</p><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div><div class="cbody"><p class="chead">Instagram начал приносить клиентов: теперь из него приходит <b>10%</b> бронирований, раньше не приходило ни одного.</p><p class="cdet">+2 300 подписчиков за год и 15 коллабораций с блогерами.</p></div></article><article class="case"><div class="cmeta"><h3>Dada School</h3><p>Платформа альтернативного образования</p><a href="https://instagram.com/da.da.school">@da.da.school</a></div><div class="cbody"><p class="chead">Поездку в Японию продали через органические посты: <b>80%</b> клиентов, <b>€25 600</b>.</p><p class="cdet">+6 000 подписчиков за 6 месяцев без рекламы.</p></div></article><article class="case"><div class="cmeta"><h3>The Future Rides</h3><p>Туры на электромотоциклах</p><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div><div class="cbody"><p class="chead">4 видео продали 2 места в новогодний тур по Сахаре: <b>€4 400</b>.</p><p class="cdet">200 заявок и 15–40k просмотров на рилс за первый месяц.</p></div></article><article class="case"><div class="cmeta"><h3>Mulino Verde</h3><p>Старинная мельница с пространством для мероприятий</p><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div><div class="cbody"><p class="chead"><b>8 ретритов</b> за первый год, все записи через Instagram.</p><p class="cdet">Ещё сделала двуязычный сайт с мероприятиями и бронированием.</p></div></article></div>
+  <h3 class="sub">Примеры</h3>
+  <h4 class="sub2">Reels</h4>
   <div class="shots reels"><figure><a class="shot" href="https://www.instagram.com/reel/DZvS_wLRZI8/"><img src="../img/fr-reel.jpg" alt="Рилс Firenze Rafting с фейерверком над Арно" loading="lazy"></a><figcaption>@firenzerafting, 122k просмотров</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgUUu5BTLpP/"><img src="../img/tfr-reel-1.jpg" alt="Рилс The Future Rides в Сахаре" loading="lazy"></a><figcaption>@thefuturerides, 37,1k просмотров</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgSsjGMTqU1/"><img src="../img/tfr-reel-2.jpg" alt="Рилс The Future Rides на дюнах" loading="lazy"></a><figcaption>@thefuturerides, 16,3k просмотров</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgyC3C_s5b-/"><img src="../img/tfr-reel-3.jpg" alt="Рилс The Future Rides на холмах Умбрии" loading="lazy"></a><figcaption>@thefuturerides</figcaption></figure></div>
-  <h3 class="sub">Дизайн</h3>
+  <h4 class="sub2">Дизайн</h4>
   <div class="shots feeds"><figure><a class="shot" href="https://instagram.com/da.da.school"><img src="../img/dada-grid.jpg" alt="Dada School Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/da.da.school">@da.da.school</a></figcaption></figure><figure><a class="shot" href="https://instagram.com/firenzerafting"><img src="../img/fr-grid.jpg" alt="Firenze Rafting Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/firenzerafting">@firenzerafting</a></figcaption></figure><figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-2.jpg" alt="Varyamente Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, мой блог о маркетинге</figcaption></figure><figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-3.jpg" alt="Varyamente Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, мой блог о маркетинге</figcaption></figure></div>
-  <h3 class="sub">Сайты</h3>
+  <h4 class="sub2">Сайты</h4>
   <div class="sites">
     <a href="https://www.firenzerafting.it/"><b>Firenze Rafting</b><span>Главная и все страницы мероприятий</span></a>
     <a href="https://varyafalcon-coder.github.io/mulinoverde/"><b>Mulino Verde</b><span>Двуязычный сайт с мероприятиями и бронированием</span></a>
@@ -185,7 +202,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 
 <section id="services">
   <h2>Услуги</h2>
-  <div class="svc"><div class="card"><h3>Ведение профиля, полный цикл</h3><p>Веду ваш Instagram от стратегии до результата.</p><ul><li>Исследование: конкуренты, ЦА, Jobs To Be Done, лестница Ханта</li><li>Контент-план и рубрики</li><li>Рилсы: съёмка, монтаж, хуки</li><li>Дизайн постов</li><li>Коллаборации с блогерами</li><li>Отчёт по результатам каждый месяц</li></ul></div><div class="card"><h3>Консультация по СММ</h3><p>Одна встреча по вашему Instagram.</p><ul><li>Что работает в профиле и что поменять</li><li>С чего начать и что публиковать</li><li>Ответы на ваши вопросы</li></ul></div><div class="card"><h3>Дизайн сайтов</h3><p>Сайты и лендинги, которые легко читать и через которые удобно записаться.</p><ul><li>Лендинги и многостраничные сайты</li><li>Версии на нескольких языках</li><li>Страницы мероприятий, формы записи, подписка на рассылку</li></ul></div><div class="card"><h3>Дизайн постов в Instagram</h3><p>Графика, по которой ленту узнают с первого взгляда.</p><ul><li>Карусели и обложки</li><li>Шаблоны, которыми может пользоваться команда</li><li>Визуальный стиль ленты</li></ul></div></div>
+  <div class="srvs"><article class="srv"><div class="shead"><h3>Ведение Instagram</h3><span class="fmt">Каждый месяц</span><p>Для бизнеса, которому нужны клиенты из Instagram, а не просто лайки.</p></div><div><ul><li>Анализ конкурентов и ЦА, затем стратегия и контент-план</li><li>Рилсы: съёмка, монтаж, хуки</li><li>Дизайн постов и коллаборации с блогерами</li><li>Цифры за месяц: что принесло заявки и что меняем</li></ul><p class="sproof"><span>На практике</span>Dada School: 80% клиентов поездки в Японию пришли из Instagram без рекламы.</p></div></article><article class="srv"><div class="shead"><h3>Консультация по СММ</h3><span class="fmt">Один созвон</span><p>Когда вы регулярно публикуете, а клиентов нет, или перед тем как нанять СММщика.</p></div><div><ul><li>Изучаю профиль и конкурентов до созвона</li><li>Что работает, что исправить в первую очередь, что публиковать</li><li>Понятный список следующих шагов</li></ul></div></article><article class="srv"><div class="shead"><h3>Дизайн постов в Instagram</h3><span class="fmt">Проект или каждый месяц</span><p>Для брендов, у которых лента выглядит случайной и не похожей на них.</p></div><div><ul><li>Визуальный стиль ленты: цвета, шрифты, раскладки</li><li>Карусели и обложки</li><li>Шаблоны, которыми команда сможет пользоваться дальше</li></ul><p class="sproof"><span>На практике</span>Ленты Dada School и Firenze Rafting выше.</p></div></article><article class="srv"><div class="shead"><h3>Дизайн сайтов</h3><span class="fmt">Проект</span><p>Когда Instagram приводит людей, но их некуда хорошо отправить.</p></div><div><ul><li>Лендинг или сайт на несколько страниц</li><li>Версии на нескольких языках</li><li>Страницы мероприятий, формы записи, подписка на рассылку</li></ul><p class="sproof"><span>На практике</span>Сайт Mulino Verde, страницы мероприятий Firenze Rafting.</p></div></article></div>
 </section>
 
 <section id="about">
