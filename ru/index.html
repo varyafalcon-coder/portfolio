@@ -4,16 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Варвара Соколова</title>
+<meta name="description" content="Маркетинг, рост в Instagram, рилсы, дизайн, партнёрства">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE short sales page, plain and direct
-   IDEA results as one aligned ledger, work shown as real Instagram screenshots
-   PICTURE her photo in the header, then reels and feeds as the examples
-   COLOUR white, ink, warm grey, one sunset orange for figures only
-   TYPE Instrument Sans 400/500/600
-   LAYOUT one 960px column; results rows share fixed figure columns; examples as image strips */
+
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#131313);
 --ink:light-dark(#1b1b1b,#ededed);
@@ -112,139 +108,121 @@ header{padding:40px 0 48px;border-bottom:1px solid var(--line)}
 @media(max-width:560px){.id{flex-direction:column;align-items:flex-start;gap:16px}.id img{width:96px;height:96px}.facts{grid-template-columns:minmax(0,1fr);gap:12px}}
 .shot{display:block;border-radius:12px;transition:opacity .15s}
 .shot:hover{opacity:.85}
+
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.nav .brand{font-weight:600;margin-right:auto;text-decoration:none}
+.menu{display:flex;gap:20px}
+.menu a{text-decoration:none;color:var(--soft);transition:color .15s}
+.menu a:hover{color:var(--ink)}
+.nav .lang a{padding:4px 8px}
+.btn.sm{min-height:36px;padding:0 14px;font-size:15px}
+.hero{padding:56px 0 48px}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.card{background:var(--panel);border-radius:14px;padding:24px}
+.card h3{margin-bottom:8px}
+.card p{color:var(--soft);margin-bottom:12px}
+.card ul{margin:0;padding-left:18px}
+.card li{margin-bottom:4px}
+.sub{font-size:21px;color:var(--soft);margin:40px 0 16px}
+.about{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:40px;align-items:start}
+.about img{border-radius:14px;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.about .intro{margin-bottom:20px}
+.about h3{font-size:17px;font-weight:600;margin:28px 0 10px}
+.facts2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts2 dt{color:var(--soft);font-size:14px}
+.facts2 dd{margin:2px 0 0;font-weight:500}
+.facts2 div{min-width:0}
+.big{font-size:clamp(44px,10vw,112px);font-weight:500;letter-spacing:-.04em;line-height:1;margin:0 0 28px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pills a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);border-radius:999px;text-decoration:none;transition:background-color .15s,color .15s}
+.pills a:first-child,.pills a:hover{background:var(--ink);color:var(--bg)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:24px 0 40px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.foot a{color:inherit}
+.who h4{font-size:20px;font-weight:500;margin:0;letter-spacing:-.01em}
+@media(max-width:760px){.menu{display:none}.svc,.about{grid-template-columns:minmax(0,1fr)}.about img{max-width:220px}.facts2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.nav .btn{display:none}}
 </style>
 </head>
-<body>
+<body id="top">
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#top">Варвара Соколова</a>
+  <span class="menu"><a href="#work">Работы</a><a href="#services">Услуги</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></span>
+  <span class="lang"><a href="../">EN</a><a href="../it/">IT</a><a href="./" aria-current="page">RU</a></span>
+  <a class="btn sm" href="#contact">Обсудить задачу</a>
+</div></nav>
 <div class="wrap">
 
-<nav class="top"><span>Варвара Соколова</span><span class="lang"><a href="../">EN</a><a href="../it/">IT</a><a href="./" aria-current="page">RU</a></span></nav>
-
-<header>
+<header class="hero">
   <div class="id">
     <img src="../img/varvara.jpg" alt="Варвара Соколова" width="640" height="800">
-    <div>
-      <h1>Варвара Соколова</h1>
-      <p class="role">Маркетинг, рост в Instagram, рилсы, дизайн, партнёрства</p>
-    </div>
+    <div><h1>Варвара Соколова</h1><p class="role">Маркетинг, рост в Instagram, рилсы, дизайн, партнёрства</p></div>
   </div>
   <p class="intro">Помогаю бизнесу получать клиентов из Instagram: от исследования и стратегии до рилсов, дизайна и коллабораций с блогерами.</p>
-  <dl class="facts">
-    <div><dt>Опыт</dt><dd>10 лет в маркетинге</dd></div>
-    <div><dt>Языки</dt><dd>Английский, итальянский, русский</dd></div>
-    <div><dt>Формат работы</dt><dd>Постоянно или под проект</dd></div>
-  </dl>
-  <div class="btns"><a class="btn" href="#contact">Связаться</a><a class="btn ghost" href="#results">Смотреть результаты</a></div>
+  <div class="btns"><a class="btn" href="#contact">Обсудить задачу</a><a class="btn ghost" href="#work">Смотреть работы</a></div>
 </header>
 
-<section id="results">
-  <h2>Последние результаты</h2>
-  <div class="ledger">
-    <div class="row">
-      <div class="who"><h3>Firenze Rafting</h3><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div>
-      <div class="fig"><b>+2 300</b><span>подписчиков за год</span></div>
-      <div class="fig"><b>0 → 10%</b><span>клиентов теперь приходят из Instagram</span></div>
-      <div class="fig"><b>15</b><span>коллабораций с блогерами</span></div>
-    </div>
-    <div class="row">
-      <div class="who"><h3>Dada School</h3><a href="https://instagram.com/da.da.school">@da.da.school</a></div>
-      <div class="fig"><b>+6 000</b><span>подписчиков за 6 месяцев без рекламы</span></div>
-      <div class="fig"><b>80%</b><span>клиентов поездки в Японию пришли с неоплаченных постов: €25 600</span></div>
-      <div class="fig"></div>
-    </div>
-    <div class="row">
-      <div class="who"><h3>The Future Rides</h3><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div>
-      <div class="fig"><b>15–40k</b><span>просмотров на рилс</span></div>
-      <div class="fig"><b>200</b><span>заявок за первый месяц</span></div>
-      <div class="fig"><b>€4 400</b><span>2 тура в Сахару, проданных с 4 видео</span></div>
-    </div>
-    <div class="row">
-      <div class="who"><h3>Mulino Verde</h3><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div>
-      <div class="fig"><b>8</b><span>ретритов за первый год, все записи через Instagram</span></div>
-      <div class="fig"></div>
-      <div class="fig"></div>
-    </div>
-  </div>
-</section>
-
 <section id="work">
-  <h2>Что я предлагаю</h2>
+  <h2>Работы</h2>
+  <div class="ledger">
+<div class="row"><div class="who"><h4>Firenze Rafting</h4><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div><div class="fig"><b>+2 300</b><span>подписчиков за год</span></div><div class="fig"><b>0 → 10%</b><span>клиентов теперь приходят из Instagram</span></div><div class="fig"><b>15</b><span>коллабораций с блогерами</span></div></div>
+<div class="row"><div class="who"><h4>Dada School</h4><a href="https://instagram.com/da.da.school">@da.da.school</a></div><div class="fig"><b>+6 000</b><span>подписчиков за 6 месяцев без рекламы</span></div><div class="fig"><b>80%</b><span>клиентов поездки в Японию пришли с неоплаченных постов: €25 600</span></div><div class="fig"></div></div>
+<div class="row"><div class="who"><h4>The Future Rides</h4><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div><div class="fig"><b>15–40k</b><span>просмотров на рилс</span></div><div class="fig"><b>200</b><span>заявок за первый месяц</span></div><div class="fig"><b>€4 400</b><span>2 тура в Сахару, проданных с 4 видео</span></div></div>
+<div class="row"><div class="who"><h4>Mulino Verde</h4><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div><div class="fig"><b>8</b><span>ретритов за первый год, все записи через Instagram</span></div><div class="fig"></div><div class="fig"></div></div>
+  </div>
+  <h3 class="sub">Reels</h3>
+  <div class="shots reels"><figure><a class="shot" href="https://www.instagram.com/reel/DZvS_wLRZI8/"><img src="../img/fr-reel.jpg" alt="Рилс Firenze Rafting с фейерверком над Арно" loading="lazy"></a><figcaption>@firenzerafting, 122k просмотров</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgUUu5BTLpP/"><img src="../img/tfr-reel-1.jpg" alt="Рилс The Future Rides в Сахаре" loading="lazy"></a><figcaption>@thefuturerides, 37,1k просмотров</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgSsjGMTqU1/"><img src="../img/tfr-reel-2.jpg" alt="Рилс The Future Rides на дюнах" loading="lazy"></a><figcaption>@thefuturerides, 16,3k просмотров</figcaption></figure><figure><a class="shot" href="https://www.instagram.com/reel/DgyC3C_s5b-/"><img src="../img/tfr-reel-3.jpg" alt="Рилс The Future Rides на холмах Умбрии" loading="lazy"></a><figcaption>@thefuturerides</figcaption></figure></div>
+  <h3 class="sub">Дизайн</h3>
+  <div class="shots feeds"><figure><a class="shot" href="https://instagram.com/da.da.school"><img src="../img/dada-grid.jpg" alt="Dada School Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/da.da.school">@da.da.school</a></figcaption></figure><figure><a class="shot" href="https://instagram.com/firenzerafting"><img src="../img/fr-grid.jpg" alt="Firenze Rafting Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/firenzerafting">@firenzerafting</a></figcaption></figure><figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-2.jpg" alt="Varyamente Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, мой блог о маркетинге</figcaption></figure><figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-3.jpg" alt="Varyamente Instagram" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, мой блог о маркетинге</figcaption></figure></div>
+  <h3 class="sub">Сайты</h3>
+  <div class="sites">
+    <a href="https://www.firenzerafting.it/"><b>Firenze Rafting</b><span>Главная и все страницы мероприятий</span></a>
+    <a href="https://varyafalcon-coder.github.io/mulinoverde/"><b>Mulino Verde</b><span>Двуязычный сайт с мероприятиями и бронированием</span></a>
+    <a href="https://florencemediamag.com/"><b>Florence Media Mag</b><span>Гид по Флоренции</span></a>
+  </div>
+</section>
 
-  <div class="offer">
-    <h3>Маркетинг и Instagram</h3>
-    <div class="skill">
-      <div><h4>Исследование и стратегия</h4><p class="soft">Что публиковать, для кого и зачем</p></div>
+<section id="services">
+  <h2>Услуги</h2>
+  <div class="svc"><div class="card"><h3>Ведение профиля, полный цикл</h3><p>Веду ваш Instagram от стратегии до результата.</p><ul><li>Исследование: конкуренты, ЦА, Jobs To Be Done, лестница Ханта</li><li>Контент-план и рубрики</li><li>Рилсы: съёмка, монтаж, хуки</li><li>Дизайн постов</li><li>Коллаборации с блогерами</li><li>Отчёт по результатам каждый месяц</li></ul></div><div class="card"><h3>Консультация по СММ</h3><p>Одна встреча по вашему Instagram.</p><ul><li>Что работает в профиле и что поменять</li><li>С чего начать и что публиковать</li><li>Ответы на ваши вопросы</li></ul></div><div class="card"><h3>Дизайн сайтов</h3><p>Сайты и лендинги, которые легко читать и через которые удобно записаться.</p><ul><li>Лендинги и многостраничные сайты</li><li>Версии на нескольких языках</li><li>Страницы мероприятий, формы записи, подписка на рассылку</li></ul></div><div class="card"><h3>Дизайн постов в Instagram</h3><p>Графика, по которой ленту узнают с первого взгляда.</p><ul><li>Карусели и обложки</li><li>Шаблоны, которыми может пользоваться команда</li><li>Визуальный стиль ленты</li></ul></div></div>
+</section>
+
+<section id="about">
+  <h2>Обо мне</h2>
+  <div class="about">
+    <img src="../img/varvara.jpg" alt="Варвара Соколова" width="640" height="800" loading="lazy">
+    <div>
+      <p class="intro">10 лет в маркетинге: фестивали, образование, outdoor-туризм. Высшее образование по бизнес-менеджменту и курс повышения квалификации по маркетингу.</p>
+      <dl class="facts2">
+        <div><dt>Опыт</dt><dd>10 лет в маркетинге</dd></div>
+        <div><dt>Языки</dt><dd>Английский, итальянский, русский</dd></div>
+        <div><dt>Формат работы</dt><dd>Постоянно или под проект</dd></div>
+      </dl>
+      <h3>Как я исследую</h3>
       <div class="methods"><span>Конкурентный анализ</span><span>Анализ ЦА</span><span>Jobs To Be Done</span><span>Лестница Ханта</span></div>
-    </div>
-    <div class="skill">
-      <div><h4>Reels</h4><p class="soft">Съёмка, монтаж, цепляющие хуки</p></div>
-      <div class="shots reels">
-        <figure><a class="shot" href="https://www.instagram.com/reel/DZvS_wLRZI8/"><img src="../img/fr-reel.jpg" alt="Firenze Rafting reel with fireworks over the Arno" loading="lazy"></a><figcaption>@firenzerafting, 122k просмотров</figcaption></figure>
-        <figure><a class="shot" href="https://www.instagram.com/reel/DgUUu5BTLpP/"><img src="../img/tfr-reel-1.jpg" alt="The Future Rides reel driving through the Sahara" loading="lazy"></a><figcaption>@thefuturerides, 37,1k просмотров</figcaption></figure>
-        <figure><a class="shot" href="https://www.instagram.com/reel/DgSsjGMTqU1/"><img src="../img/tfr-reel-2.jpg" alt="The Future Rides reel over sand dunes" loading="lazy"></a><figcaption>@thefuturerides, 16,3k просмотров</figcaption></figure>
-        <figure><a class="shot" href="https://www.instagram.com/reel/DgyC3C_s5b-/"><img src="../img/tfr-reel-3.jpg" alt="The Future Rides reel in the hills of Umbria" loading="lazy"></a><figcaption>@thefuturerides</figcaption></figure>
-      </div>
-    </div>
-    <div class="skill">
-      <div><h4>Коллаборации с блогерами</h4><p class="soft">Поиск блогеров, ТЗ, условия</p></div>
-      <p class="ex">15 коллабораций для <a href="https://instagram.com/firenzerafting">@firenzerafting</a></p>
+      <h3>Опыт до этого</h3>
+      <div class="exp"><div><span class="yr">2025</span><span>Фестиваль Trust Your Body, Флоренция</span></div><div><span class="yr">2022–2025</span><span>Art Heroes, маркетинг и программ-менеджмент</span></div><div><span class="yr">2018–2020</span><span>Фестиваль «О, да! Еда!», Санкт-Петербург</span></div></div>
+      <h3>С кем хочу работать</h3>
+      <p class="tags">Outdoor и активный отдых, путешествия, образование, частные клиники и салоны.</p>
     </div>
   </div>
-
-  <div class="offer">
-    <h3>Дизайн</h3>
-    <div class="skill">
-      <div><h4>Графика для соцсетей</h4><p class="soft">Карусели, обложки, шаблоны, визуал ленты</p></div>
-      <div class="shots feeds">
-        <figure><a class="shot" href="https://instagram.com/da.da.school"><img src="../img/dada-grid.jpg" alt="Dada School Instagram feed" loading="lazy"></a><figcaption><a href="https://instagram.com/da.da.school">@da.da.school</a></figcaption></figure>
-        <figure><a class="shot" href="https://instagram.com/firenzerafting"><img src="../img/fr-grid.jpg" alt="Firenze Rafting Instagram feed" loading="lazy"></a><figcaption><a href="https://instagram.com/firenzerafting">@firenzerafting</a></figcaption></figure>
-        <figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-2.jpg" alt="Varyamente Instagram feed" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, мой блог о маркетинге</figcaption></figure>
-        <figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-3.jpg" alt="Varyamente Instagram feed" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, мой блог о маркетинге</figcaption></figure>
-      </div>
-    </div>
-    <div class="skill">
-      <div><h4>Каталоги и документы</h4><p class="soft">Каталоги продуктов, презентации для партнёров, внутренние гайды для команды</p></div>
-      <p class="ex"></p>
-    </div>
-  </div>
-
-  <div class="offer">
-    <h3>Сайты</h3>
-    <div class="skill">
-      <div><h4>Сайты и лендинги</h4><p class="soft">Дополнительно, если проекту нужно</p></div>
-      <div class="sites">
-        <a href="https://www.firenzerafting.it/"><b>Firenze Rafting</b><span>Главная и все страницы мероприятий</span></a>
-        <a href="https://varyafalcon-coder.github.io/mulinoverde/"><b>Mulino Verde</b><span>Двуязычный сайт с мероприятиями и бронированием</span></a>
-        <a href="https://florencemediamag.com/"><b>Florence Media Mag</b><span>Гид по Флоренции</span></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <h2>Опыт до этого</h2>
-  <div class="exp">
-    <div><span class="yr">2025</span><span>Фестиваль Trust Your Body, Флоренция</span></div>
-    <div><span class="yr">2022–2025</span><span>Art Heroes, маркетинг и программ-менеджмент</span></div>
-    <div><span class="yr">2018–2020</span><span>Фестиваль «О, да! Еда!», Санкт-Петербург</span></div>
-  </div>
-</section>
-
-<section id="interests">
-  <h2>С кем хочу работать</h2>
-  <p class="tags">Outdoor и активный отдых, путешествия, образование, частные клиники и салоны.</p>
 </section>
 
 <section id="contact">
-  <h2>Связаться</h2>
-  <p class="soft">Напишите, чем занимается ваш проект и что вам нужно.</p>
-  <div class="contact">
-    <a href="mailto:varyafalcon@gmail.com">Email <span>varyafalcon@gmail.com</span></a>
-    <a href="https://t.me/varyaso">Telegram <span>@varyaso</span></a>
-    <a href="https://instagram.com/varyamente">Instagram <span>@varyamente</span></a>
+  <h2>Контакты</h2>
+  <p class="big">Варвара Соколова</p>
+  <div class="pills">
+    <a href="https://t.me/varyaso">Telegram</a>
+    <a href="mailto:varyafalcon@gmail.com">Email</a>
+    <a href="https://instagram.com/varyamente">Instagram</a>
   </div>
+  <p class="soft" style="margin-top:16px">varyafalcon@gmail.com · @varyaso</p>
 </section>
 
+<footer class="foot">
+  <span>© 2026 Варвара Соколова</span><span>Маркетинг, рост в Instagram, рилсы, дизайн, партнёрства</span><a href="#top">Наверх</a>
+</footer>
 </div>
-<footer><div class="wrap">Варвара Соколова</div></footer>
 </body>
 </html>
