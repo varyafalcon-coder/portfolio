@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Варвара Соколова</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE short sales page, plain and direct
+   IDEA results as one aligned ledger, work shown as real Instagram screenshots
+   PICTURE her photo in the header, then reels and feeds as the examples
+   COLOUR white, ink, warm grey, one sunset orange for figures only
+   TYPE Instrument Sans 400/500/600
+   LAYOUT one 960px column; results rows share fixed figure columns; examples as image strips */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#131313);
+--ink:light-dark(#1b1b1b,#ededed);
+--soft:light-dark(#6a6a6a,#a3a3a3);
+--line:light-dark(#e8e6e3,#2a2a2a);
+--panel:light-dark(#f5f4f2,#1c1c1c);
+--acc:light-dark(#c8460d,#ff7a3d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:960px;margin:0 auto;padding:0 max(5vw,16px)}
+section{padding:48px 0}
+h1,h2,h3{font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(36px,5.5vw,48px)}
+h2{font-size:clamp(30px,4vw,38px);margin-bottom:24px}
+h3{font-size:20px;letter-spacing:-.01em}
+p{margin:0}
+.soft{color:var(--soft)}
+
+.role{font-size:19px;color:var(--soft);margin:8px 0 0}
+.intro{font-size:19px;max-width:52ch;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:500;transition:background-color .15s}
+.btn:hover{background:var(--acc)}
+
+.ledger{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) repeat(3,9.5rem);gap:16px 24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.who a{color:var(--soft);font-size:15px}
+.who .per{color:var(--soft);font-size:15px;margin-top:2px}
+.fig b{display:block;font-size:30px;font-weight:500;line-height:1;letter-spacing:-.02em;color:var(--acc);font-variant-numeric:tabular-nums;white-space:nowrap}
+.fig span{display:block;font-size:14px;line-height:1.35;color:var(--soft);margin-top:8px}
+
+.offer{padding-top:8px}
+.offer+.offer{margin-top:48px}
+.offer>h3{font-size:21px;margin-bottom:4px;color:var(--soft)}
+.skill{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:16px 32px;padding:24px 0;border-bottom:1px solid var(--line)}
+.skill:first-of-type{border-top:1px solid var(--line);margin-top:16px}
+.skill h4{margin:0 0 4px;font-size:17px;font-weight:600}
+.shots{display:grid;gap:12px}
+.shots.reels{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shots.feeds{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shots figure{margin:0}
+.shots img{border-radius:12px;border:1px solid var(--line);width:100%}
+.shots.reels img{aspect-ratio:9/16;object-fit:cover;object-position:top}
+.shots.feeds img{aspect-ratio:3/4;object-fit:cover;object-position:top}
+.shots figcaption{font-size:14px;color:var(--soft);margin-top:8px;line-height:1.35}
+.ex{font-size:17px}
+.sites{display:grid;gap:8px}
+.sites a{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:14px 16px;background:var(--panel);border-radius:10px;text-decoration:none;transition:background-color .15s}
+.sites a:hover{background:color-mix(in srgb,var(--panel),var(--acc) 12%)}
+.sites b{font-weight:500}
+.sites span{color:var(--soft);font-size:15px;text-align:right}
+
+.exp{display:grid;gap:0}
+.exp div{display:grid;grid-template-columns:7rem minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.exp div:first-child{border-top:1px solid var(--line)}
+.exp .yr{color:var(--soft);font-variant-numeric:tabular-nums}
+.tags{color:var(--soft);font-size:17px}
+
+.contact{display:grid;gap:8px;max-width:480px;margin-top:20px}
+.contact a{display:flex;justify-content:space-between;gap:16px;padding:14px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;transition:border-color .15s}
+.contact a:hover{border-color:var(--acc)}
+.contact span{color:var(--soft);overflow-wrap:anywhere}
+.small{font-size:13px;color:var(--soft);margin-top:12px}
+footer{padding:24px 0 40px;font-size:14px;color:var(--soft)}
+
+@media(max-width:760px){
+ .shots.reels,.shots.feeds{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .row{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .row .who{grid-column:1/-1}
+ .skill{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:560px){
+  .fig b{font-size:24px}
+ .shots.feeds{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sites a{flex-direction:column;gap:2px}.sites span{text-align:left}
+}
+.methods{display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.methods span{background:var(--panel);border-radius:8px;padding:8px 12px;font-size:15px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-weight:500}
+.lang{display:flex;gap:4px}
+.lang a{padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--soft)}
+.lang a[aria-current]{background:var(--panel);color:var(--ink)}
+header{padding:40px 0 48px;border-bottom:1px solid var(--line)}
+.id{display:flex;align-items:center;gap:24px;margin-bottom:24px}
+.id img{width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 28px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts dt{color:var(--soft);font-size:14px}
+.facts dd{margin:2px 0 0;font-weight:500}
+@media(max-width:560px){.id{flex-direction:column;align-items:flex-start;gap:16px}.id img{width:96px;height:96px}.facts{grid-template-columns:minmax(0,1fr);gap:12px}}
+.shot{display:block;border-radius:12px;transition:opacity .15s}
+.shot:hover{opacity:.85}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav class="top"><span>Варвара Соколова</span><span class="lang"><a href="../">EN</a><a href="../it/">IT</a><a href="./" aria-current="page">RU</a></span></nav>
+
+<header>
+  <div class="id">
+    <img src="../img/varvara.jpg" alt="Варвара Соколова" width="640" height="800">
+    <div>
+      <h1>Варвара Соколова</h1>
+      <p class="role">Маркетинг, рост в Instagram, рилсы, дизайн, партнёрства</p>
+    </div>
+  </div>
+  <p class="intro">Помогаю бизнесу получать клиентов из Instagram: от исследования и стратегии до рилсов, дизайна и коллабораций с блогерами.</p>
+  <dl class="facts">
+    <div><dt>Опыт</dt><dd>10 лет в маркетинге</dd></div>
+    <div><dt>Языки</dt><dd>Английский, итальянский, русский</dd></div>
+    <div><dt>Формат работы</dt><dd>Постоянно или под проект</dd></div>
+  </dl>
+  <div class="btns"><a class="btn" href="#contact">Связаться</a><a class="btn ghost" href="#results">Смотреть результаты</a></div>
+</header>
+
+<section id="results">
+  <h2>Последние результаты</h2>
+  <div class="ledger">
+    <div class="row">
+      <div class="who"><h3>Firenze Rafting</h3><a href="https://instagram.com/firenzerafting">@firenzerafting</a></div>
+      <div class="fig"><b>+2 300</b><span>подписчиков за год</span></div>
+      <div class="fig"><b>0 → 10%</b><span>клиентов теперь приходят из Instagram</span></div>
+      <div class="fig"><b>15</b><span>коллабораций с блогерами</span></div>
+    </div>
+    <div class="row">
+      <div class="who"><h3>Dada School</h3><a href="https://instagram.com/da.da.school">@da.da.school</a></div>
+      <div class="fig"><b>+6 000</b><span>подписчиков за 6 месяцев без рекламы</span></div>
+      <div class="fig"><b>80%</b><span>клиентов поездки в Японию пришли с неоплаченных постов: €25 600</span></div>
+      <div class="fig"></div>
+    </div>
+    <div class="row">
+      <div class="who"><h3>The Future Rides</h3><a href="https://instagram.com/thefuturerides">@thefuturerides</a></div>
+      <div class="fig"><b>15–40k</b><span>просмотров на рилс</span></div>
+      <div class="fig"><b>200</b><span>заявок за первый месяц</span></div>
+      <div class="fig"><b>€4 400</b><span>2 тура в Сахару, проданных с 4 видео</span></div>
+    </div>
+    <div class="row">
+      <div class="who"><h3>Mulino Verde</h3><a href="https://instagram.com/mulinoverde.toscana">@mulinoverde.toscana</a></div>
+      <div class="fig"><b>8</b><span>ретритов за первый год, все записи через Instagram</span></div>
+      <div class="fig"></div>
+      <div class="fig"></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Что я предлагаю</h2>
+
+  <div class="offer">
+    <h3>Маркетинг и Instagram</h3>
+    <div class="skill">
+      <div><h4>Исследование и стратегия</h4><p class="soft">Что публиковать, для кого и зачем</p></div>
+      <div class="methods"><span>Конкурентный анализ</span><span>Анализ ЦА</span><span>Jobs To Be Done</span><span>Лестница Ханта</span></div>
+    </div>
+    <div class="skill">
+      <div><h4>Reels</h4><p class="soft">Съёмка, монтаж, цепляющие хуки</p></div>
+      <div class="shots reels">
+        <figure><a class="shot" href="https://www.instagram.com/reel/DZvS_wLRZI8/"><img src="../img/fr-reel.jpg" alt="Firenze Rafting reel with fireworks over the Arno" loading="lazy"></a><figcaption>@firenzerafting, 122k просмотров</figcaption></figure>
+        <figure><a class="shot" href="https://www.instagram.com/reel/DgUUu5BTLpP/"><img src="../img/tfr-reel-1.jpg" alt="The Future Rides reel driving through the Sahara" loading="lazy"></a><figcaption>@thefuturerides, 37,1k просмотров</figcaption></figure>
+        <figure><a class="shot" href="https://www.instagram.com/reel/DgSsjGMTqU1/"><img src="../img/tfr-reel-2.jpg" alt="The Future Rides reel over sand dunes" loading="lazy"></a><figcaption>@thefuturerides, 16,3k просмотров</figcaption></figure>
+        <figure><a class="shot" href="https://www.instagram.com/reel/DgyC3C_s5b-/"><img src="../img/tfr-reel-3.jpg" alt="The Future Rides reel in the hills of Umbria" loading="lazy"></a><figcaption>@thefuturerides</figcaption></figure>
+      </div>
+    </div>
+    <div class="skill">
+      <div><h4>Коллаборации с блогерами</h4><p class="soft">Поиск блогеров, ТЗ, условия</p></div>
+      <p class="ex">15 коллабораций для <a href="https://instagram.com/firenzerafting">@firenzerafting</a></p>
+    </div>
+  </div>
+
+  <div class="offer">
+    <h3>Дизайн</h3>
+    <div class="skill">
+      <div><h4>Графика для соцсетей</h4><p class="soft">Карусели, обложки, шаблоны, визуал ленты</p></div>
+      <div class="shots feeds">
+        <figure><a class="shot" href="https://instagram.com/da.da.school"><img src="../img/dada-grid.jpg" alt="Dada School Instagram feed" loading="lazy"></a><figcaption><a href="https://instagram.com/da.da.school">@da.da.school</a></figcaption></figure>
+        <figure><a class="shot" href="https://instagram.com/firenzerafting"><img src="../img/fr-grid.jpg" alt="Firenze Rafting Instagram feed" loading="lazy"></a><figcaption><a href="https://instagram.com/firenzerafting">@firenzerafting</a></figcaption></figure>
+        <figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-2.jpg" alt="Varyamente Instagram feed" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, мой блог о маркетинге</figcaption></figure>
+        <figure><a class="shot" href="https://instagram.com/varyamente"><img src="../img/varyamente-grid-3.jpg" alt="Varyamente Instagram feed" loading="lazy"></a><figcaption><a href="https://instagram.com/varyamente">@varyamente</a>, мой блог о маркетинге</figcaption></figure>
+      </div>
+    </div>
+    <div class="skill">
+      <div><h4>Каталоги и документы</h4><p class="soft">Каталоги продуктов, презентации для партнёров, внутренние гайды для команды</p></div>
+      <p class="ex"></p>
+    </div>
+  </div>
+
+  <div class="offer">
+    <h3>Сайты</h3>
+    <div class="skill">
+      <div><h4>Сайты и лендинги</h4><p class="soft">Дополнительно, если проекту нужно</p></div>
+      <div class="sites">
+        <a href="https://www.firenzerafting.it/"><b>Firenze Rafting</b><span>Главная и все страницы мероприятий</span></a>
+        <a href="https://varyafalcon-coder.github.io/mulinoverde/"><b>Mulino Verde</b><span>Двуязычный сайт с мероприятиями и бронированием</span></a>
+        <a href="https://florencemediamag.com/"><b>Florence Media Mag</b><span>Гид по Флоренции</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Опыт до этого</h2>
+  <div class="exp">
+    <div><span class="yr">2025</span><span>Фестиваль Trust Your Body, Флоренция</span></div>
+    <div><span class="yr">2022–2025</span><span>Art Heroes, маркетинг и программ-менеджмент</span></div>
+    <div><span class="yr">2018–2020</span><span>Фестиваль «О, да! Еда!», Санкт-Петербург</span></div>
+  </div>
+</section>
+
+<section id="interests">
+  <h2>С кем хочу работать</h2>
+  <p class="tags">Outdoor и активный отдых, путешествия, образование, частные клиники и салоны.</p>
+</section>
+
+<section id="contact">
+  <h2>Связаться</h2>
+  <p class="soft">Напишите, чем занимается ваш проект и что вам нужно.</p>
+  <div class="contact">
+    <a href="mailto:varyafalcon@gmail.com">Email <span>varyafalcon@gmail.com</span></a>
+    <a href="https://t.me/varyaso">Telegram <span>@varyaso</span></a>
+    <a href="https://instagram.com/varyamente">Instagram <span>@varyamente</span></a>
+  </div>
+</section>
+
+</div>
+<footer><div class="wrap">Варвара Соколова</div></footer>
+</body>
+</html>
