@@ -153,16 +153,18 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 .cdet{color:var(--soft)}
 .sub{margin-top:56px}
 .sub2{font-size:16px;font-weight:600;margin:28px 0 12px}
-.srv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.srv{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,.5fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
 .srv:first-child{border-top:1px solid var(--ink)}
-.shead h3{font-size:24px;margin-bottom:6px}
+.shead h3{font-size:24px;margin-bottom:12px}
+.sfmt{text-align:right;font-weight:500}
+.sfmt span{display:block;font-size:13px;font-weight:400;color:var(--soft);margin-bottom:2px}
 .fmt{display:inline-block;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:14px}
 .shead p{font-size:17px}
-.srv ul{margin:0 0 16px;padding-left:18px}
+.srv ul{margin:0;padding-left:18px}
 .srv li{margin-bottom:8px}
 .sproof{font-size:15px;color:var(--soft);padding-top:12px;border-top:1px solid var(--line)}
 .sproof span{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:2px}
-@media(max-width:760px){.case,.srv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.case,.srv{grid-template-columns:minmax(0,1fr)}.sfmt{text-align:left;order:-1}.sfmt{display:flex;gap:6px;align-items:baseline}.sfmt span{display:inline;margin:0}}
 
 </style>
 </head>
@@ -202,7 +204,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 
 <section id="services">
   <h2>Servizi</h2>
-  <div class="srvs"><article class="srv"><div class="shead"><h3>Gestione di Instagram</h3><span class="fmt">Mensile</span><p>Per le aziende che vogliono clienti da Instagram, non solo like.</p></div><div><ul><li>Analisi di concorrenti e pubblico, poi strategia e piano editoriale</li><li>Reel: riprese, montaggio, hook</li><li>Design dei post e collaborazioni con creator</li><li>I numeri del mese: cosa ha portato richieste e cosa cambiamo</li></ul><p class="sproof"><span>In pratica</span>Dada School: l'80% dei clienti del viaggio in Giappone è arrivato da Instagram, senza pubblicità.</p></div></article><article class="srv"><div class="shead"><h3>Consulenza SMM</h3><span class="fmt">Una call</span><p>Quando pubblichi con costanza ma non arrivano clienti, o prima di assumere un social media manager.</p></div><div><ul><li>Studio il profilo e i concorrenti prima della call</li><li>Cosa funziona, cosa sistemare per primo, cosa pubblicare</li><li>Una lista chiara dei prossimi passi</li></ul></div></article><article class="srv"><div class="shead"><h3>Design dei post Instagram</h3><span class="fmt">Progetto o mensile</span><p>Per i brand il cui feed sembra casuale e non gli somiglia.</p></div><div><ul><li>Lo stile visivo del feed: colori, font, layout</li><li>Caroselli e copertine</li><li>Template che il team può continuare a usare</li></ul><p class="sproof"><span>In pratica</span>I feed di Dada School e Firenze Rafting qui sopra.</p></div></article><article class="srv"><div class="shead"><h3>Design di siti web</h3><span class="fmt">Progetto</span><p>Quando Instagram porta persone ma non c'è un buon posto dove mandarle.</p></div><div><ul><li>Una landing page o un sito con più pagine</li><li>Versioni in più lingue</li><li>Pagine eventi, moduli di prenotazione, iscrizione alla newsletter</li></ul><p class="sproof"><span>In pratica</span>Il sito di Mulino Verde, le pagine eventi di Firenze Rafting.</p></div></article></div>
+  <div class="srvs"><article class="srv"><div class="shead"><h3>Gestione di Instagram</h3><p>Per le aziende che vogliono clienti da Instagram, non solo like.</p></div><ul><li>Analisi di concorrenti e pubblico, poi strategia e piano editoriale</li><li>Reel: riprese, montaggio, hook</li><li>Design dei post e collaborazioni con creator</li><li>I numeri del mese: cosa ha portato richieste e cosa cambiamo</li></ul><div class="sfmt"><span>Formato</span>Mensile</div></article><article class="srv"><div class="shead"><h3>Consulenza SMM</h3><p>Quando pubblichi con costanza ma non arrivano clienti, o prima di assumere un social media manager.</p></div><ul><li>Studio il profilo e i concorrenti prima della call</li><li>Cosa funziona, cosa sistemare per primo, cosa pubblicare</li><li>Una lista chiara dei prossimi passi</li></ul><div class="sfmt"><span>Formato</span>Una call</div></article><article class="srv"><div class="shead"><h3>Design dei post Instagram</h3><p>Per i brand il cui feed sembra casuale e non gli somiglia.</p></div><ul><li>Lo stile visivo del feed: colori, font, layout</li><li>Caroselli e copertine</li><li>Template che il team può continuare a usare</li></ul><div class="sfmt"><span>Formato</span>Progetto o mensile</div></article><article class="srv"><div class="shead"><h3>Design di siti web</h3><p>Quando Instagram porta persone ma non c'è un buon posto dove mandarle.</p></div><ul><li>Una landing page o un sito con più pagine</li><li>Versioni in più lingue</li><li>Pagine eventi, moduli di prenotazione, iscrizione alla newsletter</li></ul><div class="sfmt"><span>Formato</span>Progetto</div></article></div>
 </section>
 
 <section id="about">
@@ -216,8 +218,8 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
         <div><dt>Lingue</dt><dd>Inglese, italiano, russo</dd></div>
         <div><dt>Collaborazione</dt><dd>Continuativa o a progetto</dd></div>
       </dl>
-      <h3>Come faccio ricerca</h3>
-      <div class="methods"><span>Analisi dei concorrenti</span><span>Analisi del pubblico</span><span>Jobs To Be Done</span><span>Scala della consapevolezza di Hunt</span></div>
+      <h3>I framework che uso</h3>
+      <div class="methods"><span>Analisi dei concorrenti</span><span>Analisi del pubblico</span><span>Jobs To Be Done</span><span>Scala della consapevolezza di Hunt</span><span>AIDA</span><span>Disponibilità mentale</span><span>Category entry points</span><span>Matrice 9-box</span><span>Effetto esca</span><span>Paradosso della scelta</span></div>
       <h3>Esperienze precedenti</h3>
       <div class="exp"><div><span class="yr">2025</span><span>Festival Trust Your Body, Firenze</span></div><div><span class="yr">2022–2025</span><span>Art Heroes, marketing e program management</span></div><div><span class="yr">2018–2020</span><span>Festival “O, Da! Eda!”, San Pietroburgo</span></div></div>
       <h3>Con chi vorrei lavorare</h3>

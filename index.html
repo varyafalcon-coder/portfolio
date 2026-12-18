@@ -153,16 +153,18 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 .cdet{color:var(--soft)}
 .sub{margin-top:56px}
 .sub2{font-size:16px;font-weight:600;margin:28px 0 12px}
-.srv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.srv{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,.5fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
 .srv:first-child{border-top:1px solid var(--ink)}
-.shead h3{font-size:24px;margin-bottom:6px}
+.shead h3{font-size:24px;margin-bottom:12px}
+.sfmt{text-align:right;font-weight:500}
+.sfmt span{display:block;font-size:13px;font-weight:400;color:var(--soft);margin-bottom:2px}
 .fmt{display:inline-block;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:14px}
 .shead p{font-size:17px}
-.srv ul{margin:0 0 16px;padding-left:18px}
+.srv ul{margin:0;padding-left:18px}
 .srv li{margin-bottom:8px}
 .sproof{font-size:15px;color:var(--soft);padding-top:12px;border-top:1px solid var(--line)}
 .sproof span{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:2px}
-@media(max-width:760px){.case,.srv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.case,.srv{grid-template-columns:minmax(0,1fr)}.sfmt{text-align:left;order:-1}.sfmt{display:flex;gap:6px;align-items:baseline}.sfmt span{display:inline;margin:0}}
 
 </style>
 </head>
@@ -202,7 +204,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 
 <section id="services">
   <h2>Services</h2>
-  <div class="srvs"><article class="srv"><div class="shead"><h3>Instagram management</h3><span class="fmt">Monthly</span><p>For businesses that want Instagram to bring clients, not just likes.</p></div><div><ul><li>Research of your competitors and audience, then a strategy and a content plan</li><li>Reels: filming, editing, hooks</li><li>Post design and collaborations with creators</li><li>Monthly numbers: what brought inquiries and what we change</li></ul><p class="sproof"><span>In practice</span>Dada School: 80% of Japan trip clients came from Instagram, with no ads.</p></div></article><article class="srv"><div class="shead"><h3>SMM consultation</h3><span class="fmt">One call</span><p>For when you post regularly but it doesn't bring clients, or before you hire an SMM.</p></div><div><ul><li>I study your profile and competitors before the call</li><li>What works, what to fix first, what to post</li><li>A clear list of next steps</li></ul></div></article><article class="srv"><div class="shead"><h3>Instagram post design</h3><span class="fmt">Project or monthly</span><p>For brands whose feed looks random and not like them.</p></div><div><ul><li>A visual style for the feed: colours, fonts, layouts</li><li>Carousels and covers</li><li>Templates your team can keep using</li></ul><p class="sproof"><span>In practice</span>The Dada School and Firenze Rafting feeds above.</p></div></article><article class="srv"><div class="shead"><h3>Website design</h3><span class="fmt">Project</span><p>For when Instagram brings people but there's nowhere good to send them.</p></div><div><ul><li>A landing page or a site with several pages</li><li>Versions in several languages</li><li>Event pages, booking forms, newsletter signup</li></ul><p class="sproof"><span>In practice</span>Mulino Verde site, Firenze Rafting event pages.</p></div></article></div>
+  <div class="srvs"><article class="srv"><div class="shead"><h3>Instagram management</h3><p>For businesses that want Instagram to bring clients, not just likes.</p></div><ul><li>Research of your competitors and audience, then a strategy and a content plan</li><li>Reels: filming, editing, hooks</li><li>Post design and collaborations with creators</li><li>Monthly numbers: what brought inquiries and what we change</li></ul><div class="sfmt"><span>Format</span>Monthly</div></article><article class="srv"><div class="shead"><h3>SMM consultation</h3><p>For when you post regularly but it doesn't bring clients, or before you hire an SMM.</p></div><ul><li>I study your profile and competitors before the call</li><li>What works, what to fix first, what to post</li><li>A clear list of next steps</li></ul><div class="sfmt"><span>Format</span>One call</div></article><article class="srv"><div class="shead"><h3>Instagram post design</h3><p>For brands whose feed looks random and not like them.</p></div><ul><li>A visual style for the feed: colours, fonts, layouts</li><li>Carousels and covers</li><li>Templates your team can keep using</li></ul><div class="sfmt"><span>Format</span>Project or monthly</div></article><article class="srv"><div class="shead"><h3>Website design</h3><p>For when Instagram brings people but there's nowhere good to send them.</p></div><ul><li>A landing page or a site with several pages</li><li>Versions in several languages</li><li>Event pages, booking forms, newsletter signup</li></ul><div class="sfmt"><span>Format</span>Project</div></article></div>
 </section>
 
 <section id="about">
@@ -216,8 +218,8 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
         <div><dt>Languages</dt><dd>English, Italian, Russian</dd></div>
         <div><dt>Work format</dt><dd>Continuous or project-based</dd></div>
       </dl>
-      <h3>How I research</h3>
-      <div class="methods"><span>Competitor analysis</span><span>Target audience research</span><span>Jobs To Be Done</span><span>Hunt's ladder of awareness</span></div>
+      <h3>Frameworks I use</h3>
+      <div class="methods"><span>Competitor analysis</span><span>Target audience research</span><span>Jobs To Be Done</span><span>Hunt's ladder of awareness</span><span>AIDA</span><span>Mental availability</span><span>Category entry points</span><span>9-box content matrix</span><span>Decoy effect</span><span>Paradox of choice</span></div>
       <h3>Before</h3>
       <div class="exp"><div><span class="yr">2025</span><span>Trust Your Body festival, Florence</span></div><div><span class="yr">2022–2025</span><span>Art Heroes, marketing and program management</span></div><div><span class="yr">2018–2020</span><span>“O, Da! Eda!” festival, Saint Petersburg</span></div></div>
       <h3>I'd like to work with</h3>

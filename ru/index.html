@@ -153,16 +153,18 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 .cdet{color:var(--soft)}
 .sub{margin-top:56px}
 .sub2{font-size:16px;font-weight:600;margin:28px 0 12px}
-.srv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
+.srv{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr) minmax(0,.5fr);gap:16px 40px;padding:32px 0;border-top:1px solid var(--line)}
 .srv:first-child{border-top:1px solid var(--ink)}
-.shead h3{font-size:24px;margin-bottom:6px}
+.shead h3{font-size:24px;margin-bottom:12px}
+.sfmt{text-align:right;font-weight:500}
+.sfmt span{display:block;font-size:13px;font-weight:400;color:var(--soft);margin-bottom:2px}
 .fmt{display:inline-block;font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin-bottom:14px}
 .shead p{font-size:17px}
-.srv ul{margin:0 0 16px;padding-left:18px}
+.srv ul{margin:0;padding-left:18px}
 .srv li{margin-bottom:8px}
 .sproof{font-size:15px;color:var(--soft);padding-top:12px;border-top:1px solid var(--line)}
 .sproof span{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:2px}
-@media(max-width:760px){.case,.srv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.case,.srv{grid-template-columns:minmax(0,1fr)}.sfmt{text-align:left;order:-1}.sfmt{display:flex;gap:6px;align-items:baseline}.sfmt span{display:inline;margin:0}}
 
 </style>
 </head>
@@ -202,7 +204,7 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
 
 <section id="services">
   <h2>Услуги</h2>
-  <div class="srvs"><article class="srv"><div class="shead"><h3>Ведение Instagram</h3><span class="fmt">Каждый месяц</span><p>Для бизнеса, которому нужны клиенты из Instagram, а не просто лайки.</p></div><div><ul><li>Анализ конкурентов и ЦА, затем стратегия и контент-план</li><li>Рилсы: съёмка, монтаж, хуки</li><li>Дизайн постов и коллаборации с блогерами</li><li>Цифры за месяц: что принесло заявки и что меняем</li></ul><p class="sproof"><span>На практике</span>Dada School: 80% клиентов поездки в Японию пришли из Instagram без рекламы.</p></div></article><article class="srv"><div class="shead"><h3>Консультация по СММ</h3><span class="fmt">Один созвон</span><p>Когда вы регулярно публикуете, а клиентов нет, или перед тем как нанять СММщика.</p></div><div><ul><li>Изучаю профиль и конкурентов до созвона</li><li>Что работает, что исправить в первую очередь, что публиковать</li><li>Понятный список следующих шагов</li></ul></div></article><article class="srv"><div class="shead"><h3>Дизайн постов в Instagram</h3><span class="fmt">Проект или каждый месяц</span><p>Для брендов, у которых лента выглядит случайной и не похожей на них.</p></div><div><ul><li>Визуальный стиль ленты: цвета, шрифты, раскладки</li><li>Карусели и обложки</li><li>Шаблоны, которыми команда сможет пользоваться дальше</li></ul><p class="sproof"><span>На практике</span>Ленты Dada School и Firenze Rafting выше.</p></div></article><article class="srv"><div class="shead"><h3>Дизайн сайтов</h3><span class="fmt">Проект</span><p>Когда Instagram приводит людей, но их некуда хорошо отправить.</p></div><div><ul><li>Лендинг или сайт на несколько страниц</li><li>Версии на нескольких языках</li><li>Страницы мероприятий, формы записи, подписка на рассылку</li></ul><p class="sproof"><span>На практике</span>Сайт Mulino Verde, страницы мероприятий Firenze Rafting.</p></div></article></div>
+  <div class="srvs"><article class="srv"><div class="shead"><h3>Ведение Instagram</h3><p>Для бизнеса, которому нужны клиенты из Instagram, а не просто лайки.</p></div><ul><li>Анализ конкурентов и ЦА, затем стратегия и контент-план</li><li>Рилсы: съёмка, монтаж, хуки</li><li>Дизайн постов и коллаборации с блогерами</li><li>Цифры за месяц: что принесло заявки и что меняем</li></ul><div class="sfmt"><span>Формат</span>Каждый месяц</div></article><article class="srv"><div class="shead"><h3>Консультация по СММ</h3><p>Когда вы регулярно публикуете, а клиентов нет, или перед тем как нанять СММщика.</p></div><ul><li>Изучаю профиль и конкурентов до созвона</li><li>Что работает, что исправить в первую очередь, что публиковать</li><li>Понятный список следующих шагов</li></ul><div class="sfmt"><span>Формат</span>Один созвон</div></article><article class="srv"><div class="shead"><h3>Дизайн постов в Instagram</h3><p>Для брендов, у которых лента выглядит случайной и не похожей на них.</p></div><ul><li>Визуальный стиль ленты: цвета, шрифты, раскладки</li><li>Карусели и обложки</li><li>Шаблоны, которыми команда сможет пользоваться дальше</li></ul><div class="sfmt"><span>Формат</span>Проект или каждый месяц</div></article><article class="srv"><div class="shead"><h3>Дизайн сайтов</h3><p>Когда Instagram приводит людей, но их некуда хорошо отправить.</p></div><ul><li>Лендинг или сайт на несколько страниц</li><li>Версии на нескольких языках</li><li>Страницы мероприятий, формы записи, подписка на рассылку</li></ul><div class="sfmt"><span>Формат</span>Проект</div></article></div>
 </section>
 
 <section id="about">
@@ -216,8 +218,8 @@ html{scroll-behavior:smooth;scroll-padding-top:72px}
         <div><dt>Языки</dt><dd>Английский, итальянский, русский</dd></div>
         <div><dt>Формат работы</dt><dd>Постоянно или под проект</dd></div>
       </dl>
-      <h3>Как я исследую</h3>
-      <div class="methods"><span>Конкурентный анализ</span><span>Анализ ЦА</span><span>Jobs To Be Done</span><span>Лестница Ханта</span></div>
+      <h3>Фреймворки, которые я применяю</h3>
+      <div class="methods"><span>Конкурентный анализ</span><span>Анализ ЦА</span><span>Jobs To Be Done</span><span>Лестница Ханта</span><span>AIDA</span><span>Ментальная доступность</span><span>Category entry points</span><span>Матрица 9 ячеек</span><span>Эффект приманки</span><span>Парадокс выбора</span></div>
       <h3>Опыт до этого</h3>
       <div class="exp"><div><span class="yr">2025</span><span>Фестиваль Trust Your Body, Флоренция</span></div><div><span class="yr">2022–2025</span><span>Art Heroes, маркетинг и программ-менеджмент</span></div><div><span class="yr">2018–2020</span><span>Фестиваль «О, да! Еда!», Санкт-Петербург</span></div></div>
       <h3>С кем хочу работать</h3>
